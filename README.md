@@ -23,8 +23,6 @@ sql-data-warehouse-project/
 └── 04_tests/               checks the quality of the silver and gold data
 The project reads the six files from C:\sql\dwh_project\01_datasets\. Put the folder there, or change the six paths in 03_scripts/bronze/proc_load_bronze.sql. The videos show the folders without numbers: datasets there is 01_datasets here, scripts is 03_scripts.
 
-The 45 chapters: the minute in the video and the files of each one
-🏗️ Data Architecture
 The data architecture for this project follows Medallion Architecture Bronze, Silver, and Gold layers: Data Architecture
 
 Bronze Layer: Stores raw data as-is from the source systems. Data is ingested from CSV Files into SQL Server Database.
@@ -37,12 +35,15 @@ Design the architecture: a modern data warehouse with three layers, bronze, silv
 Build the ETL pipelines: load the source files and move the data through the layers.
 Model the data: facts and dimensions, ready for reports.
 Analyze it: answer business questions with SQL.
+
 🛠️ Important Links & Tools
 SQL Server and SSMS: the setup guide in 00_setup has the links and every step.
 Git: a GitHub account, to save and share your project.
 draw.io: to draw the architecture and the data model.
 Notion template: the project plan, ready to copy.
 Notion project steps: every phase and task of the project.
+
+
 🚀 Project Requirements
 Building the Data Warehouse (Data Engineering)
 Objective
@@ -68,21 +69,6 @@ For more details, refer to 02_docs/requirements.md.
 🏆 Share your build
 Finished the project? Add this badge to the top of your own README, so others can find the original project too.
 
-Built with Data With Baraa
-
-[![Built with Data With Baraa](https://img.shields.io/badge/Built_with-Data_With_Baraa-F5B301?style=for-the-badge)](https://github.com/DataWithBaraa/sql-data-warehouse-project)
-Then show your build to the others in Discussions, Show and tell.
-
-🎓 Learn with me
-Watch on YouTube, or take the guided version with a certificate on my Academy or Udemy.
-
-Course	YouTube	My Academy	Udemy
-SQL	Full course · Playlist	Full Package · Handbook	SQL Bootcamp · SQL for Analytics
-Python	Full course · Playlist	Full Package · Handbook	Python Bootcamp
-Tableau	Full course · Playlist	Full Package	Tableau Course · Chart Masterclass
-Power BI	Full course		
-Databricks	Full course		
-Materials on my website: SQL · Python · Tableau · Power BI
 
 The SQL projects
 Project	YouTube	Materials	Udemy
